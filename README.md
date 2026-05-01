@@ -21,22 +21,72 @@ This project serves as a centralized hub for AI agent "skills"—structured sets
 
 ## Key Skills
 
+### 🎨 Design & Strategy
+
 | Skill | Description |
 | --- | --- |
-| **Project Documentation** | Automates the creation and maintenance of professional project docs (README, Architecture, Testing). |
-| **Technical Writer** | Provides principles and templates for clear, user-centric developer documentation. |
-| **Telegram grammY Developer** | Expert-level coding for Telegram Bots and Mini Apps using the grammY framework and TypeScript. |
-| **User Story Writing** | Guides the creation of effective user stories following INVEST principles and Gherkin syntax. |
+| **Brainstorming** | Transforms vague ideas into validated designs through disciplined reasoning and collaboration. |
+| **Multi-Agent Brainstorming** | Structured peer-review process using multiple specialized agents to validate designs and surface risks. |
+| **User Story Writing** | Guides the creation of effective user stories using INVEST principles and Gherkin. |
+
+### ⚛️ Frontend Engineering
+
+| Skill | Description |
+| --- | --- |
+| **Frontend Developer** | Expert in React 19, Next.js 15, and modern architecture with focus on performance and RSC. |
+| **Frontend Design** | Creative engineering for distinctive, high-craft, and production-grade user interfaces. |
+| **Frontend Dev Guidelines** | Strict architectural standards and performance-safe defaults for scalable React applications. |
+| **Frontend API Integration** | Production-ready patterns for resilient API communication, race-safe state, and error handling. |
+
+### 🛠️ Code Quality & Refactoring
+
+| Skill | Description |
+| --- | --- |
+| **Code Reviewer** | High-precision reviews for bugs, security vulnerabilities, and adherence to project conventions. |
+| **Refactoring: Clean Code** | Improving code quality, maintainability, and performance using SOLID and clean code principles. |
+| **Refactoring: Tech Debt** | Identifying, quantifying, and prioritizing technical debt with actionable remediation plans. |
+| **Code Simplifier** | Enhancing code clarity, consistency, and elegance while preserving exact functionality. |
+
+### 💾 Backend & Specialized Engineering
+
+| Skill | Description |
+| --- | --- |
+| **NoSQL Expert** | Design patterns for distributed wide-column and ordered KV stores (DynamoDB, DenoKV, Cassandra). |
+| **Telegram grammY Developer** | Expert implementation of Telegram Bots using the grammY framework and TypeScript. |
+| **Docs Architect** | Architecture for comprehensive technical documentation, long-form manuals, and books. |
+
+### 📝 Documentation & Management
+
+| Skill | Description |
+| --- | --- |
+| **Project Documentation** | Centralized management of repository-level documentation (README, TODO, DESIGN). |
+| **Documentation Workflow** | Comprehensive workflow for API docs, architecture diagrams, and user guides. |
+| **Documentation Templates** | Standard structures and AI-friendly guidelines for all documentation types. |
+| **Technical Writer** | High-quality technical content, tutorials, and clear explanations of complex concepts. |
 
 ## Project Structure
 
 ```text
 IA-Agent-Skills/
 └── skills/
-    ├── project-documentation/   # Skill for managing repository documentation
-    ├── technical-writer/        # Skill for high-quality technical content
-    ├── telegram-grammyjs-developer/ # Skill for Telegram bot development
-    └── user-story-writing/      # Skill for agile requirement engineering
+    ├── brainstorming/
+    ├── code-refactoring-refactor-clean/
+    ├── code-refactoring-tech-debt/
+    ├── code-reviewer/
+    ├── code-simplifier/
+    ├── docs-architect/
+    ├── documentation/
+    ├── documentation-templates/
+    ├── frontend-api-integration-patterns/
+    ├── frontend-design/
+    ├── frontend-dev-guidelines/
+    ├── frontend-developer/
+    ├── multi-agent-brainstorming/
+    ├── nosql-expert/
+    ├── project-documentation/
+    ├── technical-writer/
+    ├── telegram-grammyjs-developper/
+    └── user-story-writing/
 ```
 
 ## Installation and Usage
